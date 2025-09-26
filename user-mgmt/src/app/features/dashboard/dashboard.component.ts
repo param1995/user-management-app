@@ -36,13 +36,10 @@ export class DashboardComponent implements OnInit, OnDestroy {
 
         this.isMobile = isHandset || isTabletPortrait;
         this.sidenavMode = this.isMobile ? 'over' : 'side';
-
-        // On mobile, sidebar should be closed by default
         if (this.isMobile) {
           this.sidenavOpened = false;
-          this.isCollapsed = false; // Don't collapse on mobile
+          this.isCollapsed = false;
         } else {
-          // On desktop, sidebar should be open by default
           this.sidenavOpened = true;
         }
       });

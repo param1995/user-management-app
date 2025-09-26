@@ -524,3 +524,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Happy Coding! 🎉**
+Project crede:
+npx nx run user-mgmt:serve --port=42100 --open
+json-server --watch db.json --port 3001
+http://localhost:3001 json-server : run
+npx nx test user-mgmt: test cases run
+npx nx test user-mgmt --coverage --watch=false
+
+Login password:
+Email Id: chavan22@gmail.com
+Password: Password
